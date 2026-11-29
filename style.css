@@ -1,0 +1,215 @@
+* {
+box-sizing: border-box;
+}
+body {
+	margin: 0;
+	font-family: system-ui, sans-serif;
+	line-height: 1.65;
+	color: #174B5A;
+	background: #B8E8F0;
+}
+header, footer {
+	padding: 1rem;
+	color: #FFFFFF;   
+	background: #0097A7;
+}
+.site-name {
+	margin: 0 0 0.5rem;
+	font-size: 1.25rem;
+	font-weigth: bold;
+}
+nav ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+nav a {
+	display: block;
+	padding: 0.35rem 0.75rem;
+	color: #ffffff;
+	border-radius: 0.35rem;
+}
+nav a:hover, nav a[aria-current="page"] {
+	background: #FFD54F;
+	color: #174B5A;
+}
+a:focus-visible {
+	outline: 3px solid #FF8F00;
+	outline-offset: 3px;
+}
+main {
+	width: min(92%, 56rem);
+	margin: 2rem auto;
+}
+.card {
+	margin: 1rem 0;
+	padding: 1rem;
+	border: 1px solid #80DEEA;
+	border-radius: 0.75rem;
+	background: #FFF8E1;
+}
+img {
+	display: block;
+	max-width: 100%;
+	heigth: auto;
+	border-radius: 0.5rem;
+}
+.button {
+	display: inline-block;
+	padding: 0.6rem 1rem;
+	border-radius: 0.35rem;
+	background: #FF9800;
+	color: white;
+	text-decoration: none;
+}
+
+```css
+/* แก้ไขสีพื้นหลังหน้าวางแผนเที่ยว */
+body.plan-page {
+    background-color: #B8E8F0 !important;
+}
+
+.plan-page .plan-container {
+    width: 90% !important;
+    max-width: 600px !important;
+    margin: 30px auto !important;
+    padding: 15px !important;
+    background-color: #ffffff !important;
+    border: 1px solid #80DEEA;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* จัดรูปภาพให้เต็มกรอบ */
+.plan-page .travel-map {
+    width: 100%;
+    display: block;
+    height: auto;
+}
+
+/* จัดข้อความ */
+.plan-page .schedule {
+    font-size: 12px;
+    line-height: 1.7;
+}
+``````css
+/* LOGIN PAGE */
+
+.login-page {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, sans-serif;
+    background: linear-gradient(135deg, #B8E8F0, #80DEEA, #0097A7);
+    min-height: 100vh;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.login-box {
+    background-color: #FFF8E1;
+    width: 100%;
+    max-width: 400px;
+    padding: 40px;
+    border-radius: 20px;
+    border: 2px solid #80DEEA;
+    box-shadow: 0 8px 25px rgba(23,75,90,0.15);
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.login-box h1 {
+    color: #0097A7;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.login-subtitle {
+    color: #527781;
+    margin-bottom: 30px;
+}
+
+.login-box h2 {
+    color: #174B5A;
+    margin-bottom: 25px;
+}
+
+.login-box form {
+    text-align: left;
+}
+
+.login-box label {
+    display: block;
+    margin-bottom: 8px;
+    color: #174B5A;
+    font-weight: bold;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #80DEEA;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 15px;
+    background-color: #FFFFFF;
+}
+
+.login-box input:focus {
+    outline: 2px solid #FFD54F;
+    border-color: #0097A7;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 14px;
+    background-color: #0097A7;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background-color: #174B5A;
+}
+
+.register-text {
+    margin-top: 25px;
+    color: #174B5A;
+}
+
+.register-text a,
+.back-home {
+    color: #0097A7;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-text a:hover,
+.back-home:hover {
+    color: #FF8F00;
+}
+
+.back-home {
+    display: inline-block;
+    margin-top: 15px;
+}
+
+@media (max-width: 480px) {
+    .login-box {
+        padding: 25px;
+    }
+}
+```
